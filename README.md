@@ -69,7 +69,7 @@ Ask questions in plain English, like *"Rank the Big 5 by 2024 return on equity"*
 | [**Credit Card Fraud Detection**](https://github.com/jharana-adhikari-AI/Credit_Card_Fraud_Detection) | Detects fraudulent transactions in a highly imbalanced dataset while keeping false positives low | Python, scikit-learn |
 | [**Phishing Email Classifier**](https://github.com/jharana-adhikari-AI/Phishing-Email-Classification-Project) | NLP that labels emails as phishing or safe, with topic modeling (LDA/NMF) | NLP, Naïve Bayes, Python |
 | [**Kalinchowk Cow Farm & Research Center**](https://kalinchowkfarm.com.np/) | A bilingual, SEO-optimized website for Nepal's first PPP-model dairy farm | React, structured data, SEO |
-| **Dairy Farmer Association Nepal** | A bilingual association site with membership applications, news and a committee directory | React, Tailwind CSS |
+| [**Dairy Farmer Association Nepal**](https://dfan.org.np/) | A bilingual association site with membership applications, news and a committee directory | React, Tailwind CSS |
 
 ---
 
